@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/omshivam/Downloads/flutter-2/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/omshivam/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/omshivam/Downloads/growprofile/android/app/.cxx/RelWithDebInfo/5a4b141p/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/omshivam/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/omshivam/Downloads/growprofile/android/app/.cxx/RelWithDebInfo/5a4b141p/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
